@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SdTapper", "SdTapper\SdTapper.csproj", "{5FB86A97-D7BE-5674-F9AE-2AD060295418}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{5FB86A97-D7BE-5674-F9AE-2AD060295418}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5FB86A97-D7BE-5674-F9AE-2AD060295418}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5FB86A97-D7BE-5674-F9AE-2AD060295418}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5FB86A97-D7BE-5674-F9AE-2AD060295418}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {6CBBA491-85D7-44BD-8ADD-7EA472C38946}
+	EndGlobalSection
+EndGlobal

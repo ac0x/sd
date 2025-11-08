@@ -1,0 +1,14 @@
+C:\Users\acom2\Desktop\SdTapper\SdTapper\obj\Release\net8.0\SdTapper.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\acom2\Desktop\SdTapper\SdTapper\obj\Release\net8.0\SdTapper.AssemblyInfoInputs.cache
+C:\Users\acom2\Desktop\SdTapper\SdTapper\obj\Release\net8.0\SdTapper.AssemblyInfo.cs
+C:\Users\acom2\Desktop\SdTapper\SdTapper\obj\Release\net8.0\SdTapper.csproj.CoreCompileInputs.cache
+C:\Users\acom2\Desktop\SdTapper\SdTapper\bin\Release\net8.0\SdTapper.exe
+C:\Users\acom2\Desktop\SdTapper\SdTapper\bin\Release\net8.0\SdTapper.deps.json
+C:\Users\acom2\Desktop\SdTapper\SdTapper\bin\Release\net8.0\SdTapper.runtimeconfig.json
+C:\Users\acom2\Desktop\SdTapper\SdTapper\bin\Release\net8.0\SdTapper.dll
+C:\Users\acom2\Desktop\SdTapper\SdTapper\bin\Release\net8.0\SdTapper.pdb
+C:\Users\acom2\Desktop\SdTapper\SdTapper\obj\Release\net8.0\SdTapper.dll
+C:\Users\acom2\Desktop\SdTapper\SdTapper\obj\Release\net8.0\refint\SdTapper.dll
+C:\Users\acom2\Desktop\SdTapper\SdTapper\obj\Release\net8.0\SdTapper.pdb
+C:\Users\acom2\Desktop\SdTapper\SdTapper\obj\Release\net8.0\SdTapper.genruntimeconfig.cache
+C:\Users\acom2\Desktop\SdTapper\SdTapper\obj\Release\net8.0\ref\SdTapper.dll
